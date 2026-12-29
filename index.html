@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>What's For Dinner</title>
+  <link rel="stylesheet" href="./meal.css">
+</head>
+<body>
+  <header>
+    <span class="logo">🍴</span>
+    <div><h1>What's For Dinner</h1><p>Your daily meal inspiration</p></div>
+    <div class="actions">
+      <svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg>
+      <svg viewBox="0 0 24 24" class="line"><path d="M4 12a8 8 0 1 0 2.5-5.8M4 3v4h4M12 8v5l3 2"/></svg>
+      <svg viewBox="0 0 24 24" class="line"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="7"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg>
+      <img src="./assets/images (5).jpg" alt="Profile">
+    </div>
+  </header>
+
+  <main class="card">
+    <section class="photo">
+      <img id="image" src="" alt="">
+      <div class="badge" id="rating"></div>
+      <div class="info" id="info"></div>
+    </section>
+
+    <section class="details">
+      <div id="tags"></div>
+      <div class="title">
+        <h2 id="name"></h2>
+        <div class="extra">
+          <span title="Save">
+            <svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg>
+          </span>
+          <span title="Share">
+            <svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M6 12l12-7M6 12l12 7" stroke="currentColor" stroke-width="2"/></svg>
+          </span>
+        </div>
+      </div>
+      <p id="description"></p>
+      <div class="warning" id="warning"><b>⚠ Extended Preparation Time</b><br>This recipe requires more than 45 minutes to prepare. Plan accordingly!</div>
+
+      <nav>
+        <button id="ingredients" data-tab="ingredients">Ingredients</button>
+        <button id="instructions" data-tab="instructions">Instructions</button>
+        <button id="nutrition" data-tab="nutrition">Nutrition</button>
+        <button id="tips" data-tab="tips">Chef's Tips</button>
+      </nav>
+      <div id="content"></div>
+
+      <button id="another">⟳ Try Another Recipe</button>
+    </section>
+  </main>
+
+  <script src="./meal.js"></script>
+</body>
+</html>
